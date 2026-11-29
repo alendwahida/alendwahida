@@ -1,5 +1,4 @@
 - 🚭 AWS Cloud Practitioner
-- 📫 [Linkedin](https://www.linkedin.com/in/alendwahida)
 
 <!---
 alendwahida/alendwahida is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
